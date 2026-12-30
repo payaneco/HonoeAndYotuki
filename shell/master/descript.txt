@@ -1,0 +1,25 @@
+// ---------------------------------------------------------
+// 伺かシェル設定ファイル (descript.txt)
+// ---------------------------------------------------------
+
+charset,UTF-8
+type,shell
+name,master
+id,honoe_yotsuki_master
+
+// 作成者情報
+craftman,payaneco
+craftmanw,payaneco
+craftmanurl,
+
+// sakura側（メイン：ほのえ）設定
+sakura.name,ほのえ
+sakura.bindgroup.0.name,デフォルト
+
+// kero側（うにゅう：よつき）設定
+kero.name,よつき
+kero.bindgroup.0.name,デフォルト
+
+// 透過色の指定（左上のピクセルを透過色とする）
+// 画像編集で背景を完全透過PNGにしている場合はコメントアウトしても動作します
+// seriko.alignmenttodesktop,free
