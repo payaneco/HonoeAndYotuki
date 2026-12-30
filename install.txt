@@ -1,5 +1,4 @@
-charset,Shift_JIS
+charset,UTF-8
 type,ghost
-name,SimpleYAYAƒeƒ“ƒvƒŒ[ƒg
-directory,simple_yaya
-
+name,ã»ã®ãˆã¨ã‚ˆã¤ã
+directory,HonoeAndYotuki

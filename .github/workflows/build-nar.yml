@@ -1,0 +1,65 @@
+name: Build NAR
+
+on:
+  push:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Build NAR
+        run: |
+          mkdir -p dist
+          zip -r -9 -X dist/HonoeAndYotuki.nar install.txt readme.txt ghost shell
+
+      - name: Upload NAR artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: HonoeAndYotuki-nar
+          path: dist/HonoeAndYotuki.nar
+          if-no-files-found: error
+          retention-days: 30
+
+  publish-pages:
+    needs: build
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Configure GitHub Pages
+        uses: actions/configure-pages@v5
+
+      - name: Download NAR artifact
+        uses: actions/download-artifact@v4
+        with:
+          name: HonoeAndYotuki-nar
+          path: site
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
