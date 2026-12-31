@@ -1,24 +1,15 @@
-charset,Shift_JIS
+charset,UTF-8
 type,ghost
 
-craftman,AuthorName
-craftmanw,ìÒ‚Ì–¼‘O
-craftmanurl,http://.........../
+craftman,payaneco
+craftmanw,payaneco
+craftmanurl,
 
-//ƒS[ƒXƒg‚Ì–¼‘O
-name,SimpleYAYAƒeƒ“ƒvƒŒ[ƒg
+name,ã»ã®ãˆã¨ã‚ˆã¤ã
 
-sakura.name,ƒƒCƒ“ƒLƒƒƒ‰‚Ì–¼‘O
-kero.name,ƒTƒuƒLƒƒƒ‰‚Ì–¼‘O
+sakura.name,ã»ã®ãˆ
+kero.name,ã‚ˆã¤ã
 
 shiori,yaya.dll
 
-//0‚ÅƒS[ƒXƒg‚ğw–¼‚µ‚È‚¢SSTP‚ğó‚¯‚È‚¢
 sstp.allowunspecifiedsend,1
-
-//ƒfƒtƒHƒ‹ƒg‚Åg‚¤ƒoƒ‹[ƒ“–¼EƒpƒX‚Ìw’èiƒRƒƒ“ƒgƒAƒEƒg’†j
-//balloon,SSPƒfƒtƒHƒ‹ƒg+
-//default.balloon.path,ssp
-
-//ƒ^ƒXƒNƒgƒŒƒCƒAƒCƒRƒ“w’èiƒRƒƒ“ƒgƒAƒEƒg’†j
-//icon,icon.ico
